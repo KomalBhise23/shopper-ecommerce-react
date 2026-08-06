@@ -1,0 +1,16 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+.container{
+    width:min(1200px, 90%);
+    margin: auto;
+}
+.navbar{
+    height: 90px;
+    display: flex;
+    align-items: center;
+      background: pink;
+  border-bottom: 1px solid #eee;
+}
